@@ -1,3 +1,9 @@
+> [!WARNING]
+> **This repository is deprecated and no longer deployed.**
+>
+> The live Yo Bro Brewery website has moved to [**YoBroBrewery/yobrobrewery.com**](https://github.com/YoBroBrewery/yobrobrewery.com) and is deployed at **[https://www.yobrobrewery.com](https://www.yobrobrewery.com)**.
+>
+> This repository contains the legacy 2022 Create React App codebase kept for historical reference only. Please direct all new issues, pull requests, and updates to [YoBroBrewery/yobrobrewery.com](https://github.com/YoBroBrewery/yobrobrewery.com).
 
 # The Yo Bro Brewery Website Source Code
 
